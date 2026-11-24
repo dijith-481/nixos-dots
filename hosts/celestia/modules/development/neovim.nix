@@ -177,4 +177,13 @@ in
     "nvim/lua".source = ../../../../config/nvim/lua;
     "nvim/lsp".source = ../../../../config/nvim/lsp;
   };
+
+  # Stable runtime path for fff.nvim's Rust backend. Its Nixpkgs derivation
+  # hardcodes an absolute store path into download.lua, which goes stale in
+  # cached bytecode after a rebuild. fff also probes $CARGO_TARGET_DIR, set in
+  # lua/plugins/fff.lua, so this symlink always resolves to the current output.
+  # Under the cache dir so any cargo command inheriting the env var from Neovim
+  # also writes its artifacts there instead of into the data dir.
+  xdg.cacheFile."nvim/fff/target/release/libfff_nvim.so".source =
+    "${pkgs.vimPlugins.fff-nvim.fff-nvim-lib}/lib/libfff_nvim.so";
 }

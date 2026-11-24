@@ -61,26 +61,26 @@ vim.filetype.add({
 	},
 })
 
--- vim.loader keys its bytecode cache by file path, but Nix store files always
--- have the same mtime, so a Home Manager rebuild that repoints a plugin
--- symlink to a new store path cannot invalidate the cache. Drop the cache
--- whenever the config generation (init.lua store path) changes, otherwise
--- stale Lua can reference GC'd store paths such as an old libfff_nvim.so.
-local loader_cache = vim.fn.stdpath("cache") .. "/luac"
-local loader_marker = loader_cache .. "/.config-generation"
-local current_generation = vim.uv.fs_realpath(vim.fn.stdpath("config") .. "/init.lua") or ""
-local cached_generation = vim.fn.filereadable(loader_marker) == 1 and vim.fn.readfile(loader_marker)[1] or nil
-if cached_generation ~= current_generation then
-	vim.fn.delete(loader_cache, "rf")
+-- vim.loader validates cached bytecode using (file size, mtime), but Nix store
+-- files are immutable with a constant mtime. Repointing a plugin symlink during
+-- a rebuild therefore cannot invalidate the cache, which can leave stale Lua
+-- with GC'd store paths baked in. Scope the cache directory to the resolved
+-- store paths instead: a rebuild naturally produces a new directory, so stale
+-- bytecode is never reused.
+local loader = vim.loader
+if loader then
+	local pack_dir = vim.fn.stdpath("data") .. "/site/pack/hm/opt"
+	local generation = { vim.uv.fs_realpath(vim.fn.stdpath("config") .. "/init.lua") or "" }
+	for _, plugin_dir in ipairs(vim.fn.glob(pack_dir .. "/*", true, true)) do
+		generation[#generation + 1] = vim.uv.fs_realpath(plugin_dir) or plugin_dir
+	end
+	loader.path = vim.fn.stdpath("cache")
+		.. "/luac-" .. vim.fn.sha256(table.concat(generation, "\n")):sub(1, 16)
+	-- NVIM 0.12 enables vim.loader by default, so enable() is a no-op and won't
+	-- create the directory for a path changed after startup.
+	vim.fn.mkdir(loader.path, "p")
+	loader.enable()
 end
-
--- Enable loader for performance
-if vim.loader then
-	vim.loader.enable()
-end
-
-vim.fn.mkdir(loader_cache, "p")
-vim.fn.writefile({ current_generation }, loader_marker)
 
 -- Global / Provider Settings
 g.have_nerd_font = true -- Icons support
