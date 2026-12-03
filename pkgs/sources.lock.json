@@ -1,62 +1,62 @@
 {
   "antigravity": {
-    "version": "2.35.0",
+    "version": "2.37.0",
     "type": "json",
     "sources": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.35.0-6394266482769920/linux-x64/Antigravity.tar.gz",
-        "hash": "sha256-uIcZy9X0CMASHud9KXQBGidIMGslkdNG60iKILxR7Ck="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.37.0-6712985268387840/linux-x64/Antigravity.tar.gz",
+        "hash": "sha256-pBXZNuaCFy6TCbrJNhf/XIhYA8yK7xh7uCziex4Emrk="
       }
     },
     "vars": {
-      "buildId": "6394266482769920"
+      "buildId": "6712985268387840"
     }
   },
   "antigravity-cli": {
-    "version": "1.5.15",
+    "version": "1.5.22",
     "type": "json",
     "sources": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.15-5514532022517760/linux-x64/cli_linux_x64.tar.gz",
-        "hash": "sha512-rz8L5YuEdZQNefmr6hnnYuzD0mXqn1bP+N2AXie6KZtEowWnlQSn/+br36KaKUxW7cTK7Rh1mQv68v7xUI7IsA=="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.22-5241614164164608/linux-x64/cli_linux_x64.tar.gz",
+        "hash": "sha512-7q7oAVcgc6j6jBufqqxi/S1+m3boub0n1fFHB8+lxk7oZh4I5X67qKJe/gcUxf6dApop4EEsNS62cUyWmdH7NQ=="
       }
     }
   },
   "chatgpt": {
-    "version": "26.1117.41037",
+    "version": "26.1123.101703",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.41037_arm64.deb",
-        "hash": "sha256-cUFG6cZnsmob1OV2M8VEM0qe1Hw5mYm/2Yz3ZBQL3FM="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb",
+        "hash": "sha256-lurbHDs+siZYSccd0bleqkghA7OUD/ihJQ+o6siYY5E="
       },
       "x86_64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.41037_amd64.deb",
-        "hash": "sha256-gw4lG2ykrUX+aQQSenkOjwD3wm7UyAOUc/cyPHxOJpI="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb",
+        "hash": "sha256-lun+GgfX2Bj7p/0BZFpf+OxKm8cXy3ICjN9YbZj/pzE="
       }
     }
   },
   "claude-desktop": {
-    "version": "6.28899.6",
+    "version": "18.19841.1",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_6.28899.6_arm64.deb",
-        "hash": "sha256-I5wg0hhFbKzGVtSDgv1ZEWMlrGeapOR2N3rxRWrIVxU="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.19841.1_arm64.deb",
+        "hash": "sha256-3jSz6N10KBPTU7+Ef/bu4VDkeffwjBL49pkXyQnFUhs="
       },
       "x86_64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_6.28899.6_amd64.deb",
-        "hash": "sha256-fjgWAdhlcBSWQ9Uum4nCZXWrEvp4iqQf/dTMpbBjjPg="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_18.19841.1_amd64.deb",
+        "hash": "sha256-4oakiXFUuHA/8/+Cy6CaQM+eyKgJcGSwahXOqfTiSVk="
       }
     }
   },
   "command-code": {
-    "version": "1.93.2",
+    "version": "1.94.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/command-code/-/command-code-1.93.2.tgz",
-        "hash": "sha512-/4tEtucmvOnQqoG+u4v+viuxSAQxXUe727B6K2vpQ/y+sWQG848TqcLYSg9BDxufsfedKrsGn/Io+Ra4+0h6oQ=="
+        "url": "https://registry.npmjs.org/command-code/-/command-code-1.94.0.tgz",
+        "hash": "sha512-uIwXRKjkNoRt/zHymJ7fK9iGx/NWijfqNo/ZBIaLcFXBsHCVZu3OLYa1FxvGZ3rPonV3lpZGg51oRRuT2e7nUg=="
       }
     },
     "lockfile": "pkgs/locks/command-code"
@@ -73,68 +73,68 @@
     "lockfile": "pkgs/locks/loc"
   },
   "opencode": {
-    "version": "2.4.1",
+    "version": "2.4.4",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.1.tgz",
-        "hash": "sha512-FYQAnneVlLmqy862674vvRVkj8yHuZAFHJGV3UCGQxo8aKG58IHPKrspbxruVajnIEpb0t8PeO63H/oW4vJG5A=="
+        "url": "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.4.tgz",
+        "hash": "sha512-INPN459nna3+9qIsYpbUHL/lNRNFJG8xO6F80FGoVThDp/zsuLTdMpFRvzTvAp0qjA0q4Ob5b/ZJFopyEViYRQ=="
       }
     }
   },
   "opencode-desktop": {
-    "version": "2.4.1",
+    "version": "2.4.4",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://opencode.ai/files/bin/2.4.1/opencode-desktop-linux-amd64.deb",
-        "hash": "sha256-k8zMWyaFppfYyMcLCViYrAMc1v3tqNg9sGzuuxec4zI="
+        "url": "https://opencode.ai/files/bin/2.4.4/opencode-desktop-linux-amd64.deb",
+        "hash": "sha256-3MaE9Jvmesk5A10PC6TqJSkrBpYuzmoVnjWVN/VXMhc="
       }
     }
   },
   "tsrs": {
-    "version": "7.1.0-beta.tsrs5",
+    "version": "7.1.0-beta.tsrs9",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/@tsrs/linux-x64-gnu/-/linux-x64-gnu-7.1.0-beta.tsrs5.tgz",
-        "hash": "sha512-hyg70btCCaMT3RvFYU0KEibFyQjFUUfrqk4zTl7rf/7G3HPO3X6sEs8J/AHYUvJB0cA+dXgU/adkiZf1XJI/XA=="
+        "url": "https://registry.npmjs.org/@tsrs/linux-x64-gnu/-/linux-x64-gnu-7.1.0-beta.tsrs9.tgz",
+        "hash": "sha512-BOkXk6VjU/A1eFLfpFJWn5hFFw8CuPiXbAPLyh7fff2rfOHv6R6ANG5jHMW5F6+WUglQ5f23xmEO5pyAZ8Ij3A=="
       }
     }
   },
   "vercel": {
-    "version": "66.6.0",
+    "version": "68.3.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/vercel/-/vercel-66.6.0.tgz",
-        "hash": "sha512-3Dd3wPzYvcRoAqLTrqCH6I4geTBqmc+29kcdflcDmiDDmRtVZ2LZSPz6ym4U5Nh3NxCiDGZgCxn5HsGbkzSwuw=="
+        "url": "https://registry.npmjs.org/vercel/-/vercel-68.3.0.tgz",
+        "hash": "sha512-CCPEoK+eaGzoAloxNKCCEldhkUC3apecsdXISr7n5gSuyx9OY+4JCM1l/wnUdCYY7uc84ZqHVErxpPOrrBoeFw=="
       }
     },
     "lockfile": "pkgs/locks/vercel"
   },
   "vite-plus": {
-    "version": "1.7.0",
+    "version": "1.9.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/vite-plus/-/vite-plus-1.7.0.tgz",
-        "hash": "sha512-dWeTqWhRXZSIr9i45IjPXjiAuLtHOdiRrZNBCusyhb/06MxFHOSbVKqG5bq9svxsE494AMHmVocBvzem+a6qHw=="
+        "url": "https://registry.npmjs.org/vite-plus/-/vite-plus-1.9.0.tgz",
+        "hash": "sha512-HgGvgE2G2HjnkaFkWPnUSCsBgDkXu0GiD9vKzACG64Wiu9Xoh6P5D34dIepPpTr6XJwnB0inYzz1WNnejUdfpQ=="
       }
     },
     "lockfile": "pkgs/locks/vite-plus"
   },
   "vp": {
-    "version": "1.7.0",
+    "version": "1.9.0",
     "type": "github-release",
     "sources": {
       "x86_64-linux": {
-        "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.7.0/vp-x86_64-unknown-linux-musl.tar.gz",
-        "hash": "sha256-Mg1rEfizbYHPaUk660f47r45PS2p9iHC2r2nDRrp0Xc="
+        "url": "https://github.com/voidzero-dev/vite-plus/releases/download/v1.9.0/vp-x86_64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-C42GuRbSLd9BonwQ5Kka6EizmVlCf72Ttx2O315hRbQ="
       }
     },
     "vars": {
-      "tag": "v1.7.0"
+      "tag": "v1.9.0"
     }
   }
 }
