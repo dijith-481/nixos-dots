@@ -26,8 +26,25 @@ jobs:
             accept-flake-config = false
       - name: Check update behavior
         run: python3 scripts/test-dots.py
+      - name: Stub local-only kiri flake input for CI
+        run: |
+          mkdir -p "$RUNNER_TEMP/kiri-stub"
+          touch "$RUNNER_TEMP/kiri-stub/config.example.kdl"
+          cat > "$RUNNER_TEMP/kiri-stub/flake.nix" <<'EOF'
+          {
+            inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+            outputs = { nixpkgs, ... }:
+              let pkgs = nixpkgs.legacyPackages.x86_64-linux;
+              in {
+                packages.x86_64-linux.default = pkgs.runCommand "kiri-stub" { } "mkdir -p $out/bin";
+              };
+          }
+          EOF
       - name: Evaluate packages, system and cache compatibility
         # Evaluates every output and builds the `checks` output. --no-build cannot
         # be used here: stylix's base16Scheme is an IFD and a fresh runner has to
         # realise that derivation during evaluation.
-        run: nix flake check --no-update-lock-file
+        run: |
+          nix flake check --no-write-lock-file \
+            --override-input kiri "path:$RUNNER_TEMP/kiri-stub" \
+            --override-input kiri/nixpkgs nixpkgs

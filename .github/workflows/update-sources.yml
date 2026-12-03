@@ -101,10 +101,30 @@ jobs:
           done
           printf '%s\n' "${failed[@]}" > "$RUNNER_TEMP/failed.txt"
 
+      - name: Stub local-only kiri flake input for CI
+        run: |
+          mkdir -p "$RUNNER_TEMP/kiri-stub"
+          touch "$RUNNER_TEMP/kiri-stub/config.example.kdl"
+          cat > "$RUNNER_TEMP/kiri-stub/flake.nix" <<'EOF'
+          {
+            inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+            outputs = { nixpkgs, ... }:
+              let pkgs = nixpkgs.legacyPackages.x86_64-linux;
+              in {
+                packages.x86_64-linux.default = pkgs.runCommand "kiri-stub" { } "mkdir -p $out/bin";
+              };
+          }
+          EOF
+
       - name: Evaluate the full system
         run: |
-          nix eval --no-update-lock-file --raw ".#nixosConfigurations.$HOST.config.system.build.toplevel.drvPath"
-          nix flake check --no-update-lock-file
+          nix eval --no-write-lock-file \
+            --override-input kiri "path:$RUNNER_TEMP/kiri-stub" \
+            --override-input kiri/nixpkgs nixpkgs \
+            --raw ".#nixosConfigurations.$HOST.config.system.build.toplevel.drvPath"
+          nix flake check --no-write-lock-file \
+            --override-input kiri "path:$RUNNER_TEMP/kiri-stub" \
+            --override-input kiri/nixpkgs nixpkgs
 
       - name: Write PR body
         id: body

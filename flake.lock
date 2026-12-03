@@ -223,11 +223,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795363523,
-        "narHash": "sha256-ahvsbtA2298DjN5UF/u+7bijj/sN5X88Iyw7KjuModw=",
+        "lastModified": 1795543501,
+        "narHash": "sha256-pLH84Y+rofVpJ55m+rh4F8GNo+803bnpXVftm2SrKZ0=",
         "ref": "feat/kiri",
-        "rev": "4915eac55fc844f9523b40c687ed4b2f10b1570d",
-        "revCount": 2,
+        "rev": "73b8143c53df50d699853ca6133257c85a8c1edc",
+        "revCount": 3,
         "type": "git",
         "url": "file:///home/dijith/Dev/personal/file-manager"
       },
