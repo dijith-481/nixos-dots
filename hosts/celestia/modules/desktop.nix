@@ -7,6 +7,7 @@
     # defaults instead of forcing Vulkan, syncobj, multiplane and blocklist bypasses.
     brave
     google-chrome
+    ladybird
 
     # zen twilight only — stable removed (twilight supersedes it)
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".twilight

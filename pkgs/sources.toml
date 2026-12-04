@@ -56,6 +56,16 @@ dist = "stable"
 component = "main"
 package = "chatgpt"
 
+[ladybird]
+# Official alpha builds from the Ladybird apt repo (dists/noble).
+arch = { x86_64-linux = "amd64" }
+[[ladybird.source]]
+type = "apt"
+repo = "https://apt.ladybird.org"
+dist = "noble"
+component = "main"
+package = "ladybird"
+
 [opencode-desktop]
 arch = { x86_64-linux = "amd64" }
 # The desktop app ships in lockstep with the @opencode/cli npm package.

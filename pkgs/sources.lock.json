@@ -61,6 +61,16 @@
     },
     "lockfile": "pkgs/locks/command-code"
   },
+  "ladybird": {
+    "version": "2026.49.1-1~ubuntu24.04",
+    "type": "apt",
+    "sources": {
+      "x86_64-linux": {
+        "url": "https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.49.1-1~ubuntu24.04_amd64.deb",
+        "hash": "sha256-7sJ8MsbDR4exnSn8H3uaCTJcF6T1deZG1hBlVG2Ad0U="
+      }
+    }
+  },
   "loc": {
     "version": "0.5.0",
     "type": "crate",

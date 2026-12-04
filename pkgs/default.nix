@@ -20,6 +20,7 @@ in
   dotsLib = {
     sources = final.callPackage ./lib/sources.nix { };
     mkElectronDeb = final.callPackage ./lib/electron-deb.nix { inherit (final.dotsLib) sources; };
+    mkDeb = final.callPackage ./lib/deb.nix { inherit (final.dotsLib) sources; };
     mkPrebuiltBinary = final.callPackage ./lib/prebuilt-binary.nix { inherit (final.dotsLib) sources; };
     mkNodeModules = final.callPackage ./lib/node-modules.nix { inherit (final.dotsLib) sources; };
     mkNpmCli = final.callPackage ./lib/npm-cli.nix { inherit (final.dotsLib) mkNodeModules; };
