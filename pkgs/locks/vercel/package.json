@@ -3,6 +3,6 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "vercel": "68.3.0"
+    "vercel": "68.6.0"
   }
 }
