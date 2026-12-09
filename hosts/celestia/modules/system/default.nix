@@ -13,6 +13,8 @@
     procs
     hyperfine
 
+    yt-dlp # YouTube (and many other sites) video downloader
+
     pulseaudio
     pavucontrol
     lm_sensors
