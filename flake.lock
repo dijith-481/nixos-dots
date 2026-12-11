@@ -177,6 +177,29 @@
         "type": "gitlab"
       }
     },
+    "helium-browser": {
+      "inputs": {
+        "home-manager": [
+          "home-manager"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796900686,
+        "narHash": "sha256-ceel3R35nJeSxzyVWR4bT6LQ8pQHj2BtqoiDm0iWiMk=",
+        "owner": "0xc000022070",
+        "repo": "helium-browser-flake",
+        "rev": "e075200bd224bcb50ac60738a2072184a89b09c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "0xc000022070",
+        "repo": "helium-browser-flake",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -436,6 +459,7 @@
       "inputs": {
         "brave-nixpkgs": "brave-nixpkgs",
         "delta": "delta",
+        "helium-browser": "helium-browser",
         "home-manager": "home-manager",
         "kiri": "kiri",
         "niri": "niri",

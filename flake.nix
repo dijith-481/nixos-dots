@@ -17,6 +17,14 @@
     };
     stylix.url = "github:nix-community/stylix";
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
+    # Helium (imputnet) — privacy-focused Chromium fork, not yet in nixpkgs
+    # (upstream PR NixOS/nixpkgs#498572 still open). Same flake author as
+    # zen-browser above; upstream binary releases, GPG-verified by the flake.
+    helium-browser = {
+      url = "github:0xc000022070/helium-browser-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+    };
     # Official Delta Linux binaries. `follows` keeps Delta on our nixpkgs so its
     # bundled glibc matches the host Mesa/LLVM stack loaded from
     # /run/opengl-driver; a stale pin breaks GPU adapter detection at startup.

@@ -11,6 +11,8 @@
 
     # zen twilight only — stable removed (twilight supersedes it)
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".twilight
+    # helium — imputnet's privacy-focused Chromium fork (upstream binaries)
+    inputs.helium-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
     inputs.delta.packages."${pkgs.stdenv.hostPlatform.system}".delta
     zathura
     localsend
