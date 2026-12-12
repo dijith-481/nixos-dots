@@ -1,52 +1,52 @@
 {
   "antigravity": {
-    "version": "2.39.0",
+    "version": "2.40.0",
     "type": "json",
     "sources": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.39.0-6460267027103744/linux-x64/Antigravity.tar.gz",
-        "hash": "sha256-DzK2Kp/Gpy9lsz8HluDEqhrhmfemnAWB3sNsXvkphqA="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.40.0-5902526466359296/linux-x64/Antigravity.tar.gz",
+        "hash": "sha256-iCzApTnHA6fFaK99V5dctm5Jd98ZhDqQsAWIKf62hmo="
       }
     },
     "vars": {
-      "buildId": "6460267027103744"
+      "buildId": "5902526466359296"
     }
   },
   "antigravity-cli": {
-    "version": "1.5.28",
+    "version": "1.5.30",
     "type": "json",
     "sources": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/linux-x64/cli_linux_x64.tar.gz",
-        "hash": "sha512-ARQ3kDovbs2R562EcwqGAUKa4UPv29P/4YeBR2dL1dCDppLWr1Mk3YW7gYBtfnjerPC5eyyyTlp1cRaZWX68EQ=="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.30-6546581994995712/linux-x64/cli_linux_x64.tar.gz",
+        "hash": "sha512-3lKllDd3gQBc+W4oc24V+eGYq+xsRzo2ato8lgcnmNN6YyfIr05il+m62l86FBnGhliNhdCaxZo4M1Ul2Z3IaA=="
       }
     }
   },
   "chatgpt": {
-    "version": "26.1204.51411",
+    "version": "26.1209.32027",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_arm64.deb",
-        "hash": "sha256-yBz8YfumR52XR/LZQskQ+aAHcbHrcvYDS2Yc/AbHUwU="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_arm64.deb",
+        "hash": "sha256-IwLN6BFPzPVkx0gH7i+57fP3I/6VQB8u6KcXjBeYmBs="
       },
       "x86_64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_amd64.deb",
-        "hash": "sha256-zf9IjMUo1N3PdDVtWoCd3ROejo2Lf0zOPjCaQ5xVOHE="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_amd64.deb",
+        "hash": "sha256-g11ucJ+moXHLZvdMSyBMCAUFOdydc5Y/MM2eHLT3U2E="
       }
     }
   },
   "claude-desktop": {
-    "version": "19.9903.0",
+    "version": "19.9903.1",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_19.9903.0_arm64.deb",
-        "hash": "sha256-m8tq2MixspMUwYZlz4WTCuCf8iyVxdkDJIuHL287Hqs="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_19.9903.1_arm64.deb",
+        "hash": "sha256-e/auSQwSL0HR7lp699TANeh8RO6+NGuquOGbwhUxlMA="
       },
       "x86_64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_19.9903.0_amd64.deb",
-        "hash": "sha256-QaN3wY5uU84Ct/e3olM/FQwVYTy1m3qWC9qfg5qGKKw="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_19.9903.1_amd64.deb",
+        "hash": "sha256-i2Fb7nNWBjZIq8yvjoITv9C+oJX1f7JUFdCrIHozOuM="
       }
     }
   },
@@ -113,12 +113,12 @@
     }
   },
   "vercel": {
-    "version": "68.9.0",
+    "version": "69.1.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/vercel/-/vercel-68.9.0.tgz",
-        "hash": "sha512-O0mkDJYDsAB6WqVVie5UluJWL1jny6an4CgL+2jNoUCTiBn/M08AGJni8sFrLJnzFg8DHnNUsVZLAiNduzSlog=="
+        "url": "https://registry.npmjs.org/vercel/-/vercel-69.1.0.tgz",
+        "hash": "sha512-gGHXvd+HNYMWE/xQUfFkJ7gS/KArCZsyeeoX0yKc0MCyXTkBWQozsvaLhZVyF+eI9xa4IonolqMeFPNg/EVkuQ=="
       }
     },
     "lockfile": "pkgs/locks/vercel"
