@@ -58,6 +58,8 @@ in
     # while i915_flip workers wait in drm_atomic_helper_wait_for_flip_done,
     # producing system-wide I/O PSI despite almost no NVMe activity.
     "i915.enable_psr=0"
+    # Prevent Intel AX211 Bluetooth USB autosuspend from stalling A2DP streams.
+    "btusb.enable_autosuspend=0"
   ];
   # Hide the OS choice for bootloaders.
   # It's still possible to open the bootloader list by pressing any key
@@ -293,6 +295,17 @@ in
     enable = true;
     pulse.enable = true;
     alsa.enable = true;
+    # Allow native 44.1 kHz (matching A2DP aptX streams) and keep a larger
+    # minimum quantum so 2.4 GHz Wi-Fi/BT jitter does not cause audio glitches.
+    extraConfig.pipewire."10-bluetooth-audio-stability" = {
+      "context.properties" = {
+        "default.clock.rate" = 48000;
+        "default.clock.allowed-rates" = [ 44100 48000 ];
+        "default.clock.quantum" = 1024;
+        "default.clock.min-quantum" = 512;
+        "default.clock.max-quantum" = 2048;
+      };
+    };
   };
   # PipeWire and browser screen capture need RTKit to schedule real-time media
   # threads without falling back to normal priority under CPU load.
