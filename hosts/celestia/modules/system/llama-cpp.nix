@@ -12,11 +12,14 @@ let
       cache-type-v = "q8_0";
       no-mmproj = true;
       ctx-size = 32768;
+      parallel = 1;       # Single slot keeps KV prompt cache hot and lowers memory overhead
+      load-mode = "none"; # Avoid duplicate mmap page-cache copy on Intel Arc unified memory
     };
 
     # 1. Fast coding & tool-calling daily driver (~8.1 GB MoE, 2.5B active)
     "daily" = {
       hf-repo = "JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF:Q4_K_M";
+      offline = true; # Already cached; skips the 15s Hugging Face check on load
     };
 
     # 2. Heavyweight coding & tool-calling model (~19 GB MoE, 3B active + MTP)
@@ -37,6 +40,7 @@ in
   users.users.llama-cpp = {
     isSystemUser = true;
     group = "llama-cpp";
+    home = "/var/lib/llama-cpp"; # Prevents Mesa from trying /var/empty/.cache on manual runs
     extraGroups = [
       "video"
       "render"
