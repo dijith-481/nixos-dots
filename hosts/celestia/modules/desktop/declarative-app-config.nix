@@ -400,7 +400,7 @@
           "local": {
             "package": "@opencode/ai/providers/openai-compatible",
             "settings": {
-              "baseURL": "http://127.0.0.1:8080/v1",
+              "baseURL": "http://127.0.0.1:18080/v1",
               "apiKey": "local",
               // Prevent timeouts while llama-server swaps models on first request
               "headerTimeout": 600000

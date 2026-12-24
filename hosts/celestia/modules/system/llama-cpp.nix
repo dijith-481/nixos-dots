@@ -49,7 +49,7 @@ in
 
     settings = {
       host = "127.0.0.1";
-      port = 8080;
+      port = 18080;
       models-preset = modelsPreset;
       models-max = 1; # Never hold both models in 32 GB RAM at once
       jinja = true;   # Required for proper tool-calling templates
