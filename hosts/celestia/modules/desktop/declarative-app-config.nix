@@ -393,6 +393,39 @@
       {
         "$schema": "https://opencode.ai/config.json",
         "lsp": false,
+        // Default to the fast daily driver; switch to local/qwen with /models
+        "model": "local/daily",
+
+        "providers": {
+          "local": {
+            "package": "@opencode/ai/providers/openai-compatible",
+            "settings": {
+              "baseURL": "http://127.0.0.1:8080/v1",
+              "apiKey": "local",
+              // Prevent timeouts while llama-server swaps models on first request
+              "headerTimeout": 600000
+            },
+            "compatibility": {
+              "reasoningField": "reasoning_content"
+            },
+            "models": {
+              "daily": {
+                "name": "Daily (Mellum2.1-12B-A2.5B-Instruct)",
+                "limit": {
+                  "context": 32768,
+                  "output": 8192
+                }
+              },
+              "qwen": {
+                "name": "Qwen4-35B-A3B (Heavy Coding)",
+                "limit": {
+                  "context": 32768,
+                  "output": 16384
+                }
+              }
+            }
+          }
+        },
         "mcp": {
           "clickup": {
             "type": "remote",

@@ -13,6 +13,7 @@ in
       ./modules/system/display-manager.nix
       ./modules/system/power.nix
       ./modules/system/brave-proton.nix
+      ./modules/system/llama-cpp.nix
     ];
 
   boot.loader.systemd-boot = {
