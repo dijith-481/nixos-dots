@@ -14,7 +14,7 @@ let
 
       state_dir="${config.xdg.stateHome}/proton-drive-sync"
       stamp_file="$state_dir/last-archive-warn"
-      remote_root="''${REMOTE_ROOT:-/}"
+      remote_root="''${REMOTE_ROOT:-/my-files}"
       max_age_days="''${MAX_AGE_DAYS:-90}"
 
       mkdir -p "$state_dir"

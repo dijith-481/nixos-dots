@@ -41,7 +41,9 @@ stdenv.mkDerivation {
       done
     fi
 
-    makeWrapper $out/share/antigravity/antigravity $out/bin/antigravity \
+    bin="$out/share/antigravity/antigravity-app"
+    [ -x "$bin" ] || bin="$out/share/antigravity/antigravity"
+    makeWrapper "$bin" $out/bin/antigravity \
       --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath libs}
 
     runHook postInstall

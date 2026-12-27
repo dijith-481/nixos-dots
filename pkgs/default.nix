@@ -17,6 +17,12 @@ in
   # The pinned nixpkgs already supplies AWS-LC (anyrun), pkg-config/oniguruma
   # (scooter), pkg-config/zstd (figma-agent), and libgit2 (fff-nvim).
 
+  # nixpkgs' proton-vpn 4.22.0 sets pname = "proton-vpn" while upstream's
+  # dist-info metadata is still proton-vpn-gtk-app, tripping pythonMetadataCheckPhase.
+  proton-vpn = prev.proton-vpn.overrideAttrs {
+    dontCheckPythonMetadata = true;
+  };
+
   dotsLib = {
     sources = final.callPackage ./lib/sources.nix { };
     mkElectronDeb = final.callPackage ./lib/electron-deb.nix { inherit (final.dotsLib) sources; };
