@@ -81,6 +81,7 @@ in
     bemoji
     wtype
     proton-vpn
+    proton-drive
     anyrun
     imagemagick
     hyprpicker

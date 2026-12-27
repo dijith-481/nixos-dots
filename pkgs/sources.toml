@@ -167,3 +167,12 @@ lockfile = true
 [[loc.source]]
 type = "crate"
 crate = "loc"
+
+[proton-drive]
+arch = { x86_64-linux = "x64" }
+[[proton-drive.source]]
+type = "json"
+url = "https://proton.me/download/drive/cli/version.json"
+items = "Releases"
+version = "Version"
+download = "https://proton.me/download/drive/cli/{version}/linux-{arch}/proton-drive"

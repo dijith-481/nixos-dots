@@ -38,6 +38,7 @@ in
     ./modules/desktop/yazi.nix
     ./modules/wayland.nix
     ./modules/system
+    ./modules/system/proton-drive-sync.nix
   ];
   home.username = "dijith";
   home.homeDirectory = "/home/dijith";
