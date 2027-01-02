@@ -13,50 +13,50 @@
     }
   },
   "antigravity-cli": {
-    "version": "1.6.4",
+    "version": "1.6.7",
     "type": "json",
     "sources": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz",
-        "hash": "sha512-7FhEwxMM14uczbEOyb9vbslgkztMw+/nwjxqgLRjVZHSpLPMnY4lxa/gtgrd3KNFLL6mcRK63kLwkkCtXh0ycg=="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.7-6098544143237120/linux-x64/cli_linux_x64.tar.gz",
+        "hash": "sha512-LeIVUNjuv5iyHnxbu0MNrezj3GahrgIcqz/uqy/kK3b8Vyn0RvTXFY9kUiUDS3hGXcvbzaS3yrIFAHRN5Y+6aw=="
       }
     }
   },
   "chatgpt": {
-    "version": "26.1218.51550",
+    "version": "26.1218.151242",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_arm64.deb",
-        "hash": "sha256-te63elVq6DvFc+Ghx1bfHkoSbo0eNKuXd2iKXi7r7CY="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.151242_arm64.deb",
+        "hash": "sha256-0JdX5eFmw6b7CtmsooBRnWwnrtGKMYn2rzA/SZq/MGc="
       },
       "x86_64-linux": {
-        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_amd64.deb",
-        "hash": "sha256-yyNjmfhOfHH1UHvzxfG+vtXh0j5pyUH/0zaJmgBEQgE="
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.151242_amd64.deb",
+        "hash": "sha256-NRQA3yY88sfuNZC4qz+c8Nu9gbzc9mUGlEERRDm13Nk="
       }
     }
   },
   "claude-desktop": {
-    "version": "20.3155.1",
+    "version": "20.12914.0",
     "type": "apt",
     "sources": {
       "aarch64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.3155.1_arm64.deb",
-        "hash": "sha256-cgl464rlQfIKla+iNdq66eW9p1ESd1v525/yB5ScqUg="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_arm64.deb",
+        "hash": "sha256-r33iEuFbKpMRhZfTwEZCjsNDPWg5X0ZDpfywKU/g2xQ="
       },
       "x86_64-linux": {
-        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.3155.1_amd64.deb",
-        "hash": "sha256-tBgsN6OKmKSLSODVePSlr5fsaZT53FkKNIfuDsQnaoI="
+        "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_amd64.deb",
+        "hash": "sha256-66I/HywV6Ts1gVin9qdFB7hl93x6q91W2NeuyrAfBro="
       }
     }
   },
   "command-code": {
-    "version": "1.100.3",
+    "version": "1.100.4",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/command-code/-/command-code-1.100.3.tgz",
-        "hash": "sha512-sJZItFELrDN4isxc4R6wEaCx7guXzyLWwkJsg+NEsKD6A5jjIirNIBuv8QzQ9vK1lGB3HeZFp5C0Ek0xhQbWDQ=="
+        "url": "https://registry.npmjs.org/command-code/-/command-code-1.100.4.tgz",
+        "hash": "sha512-DT52uo2nbYk52seL1dRRIpwLnlx3gKTzLTY7P5d5v5V3ScXk/2IF5T0ri29l5cv/UZRKHh6oi3NwOxZFhvuH0w=="
       }
     },
     "lockfile": "pkgs/locks/command-code"
@@ -83,22 +83,22 @@
     "lockfile": "pkgs/locks/loc"
   },
   "opencode": {
-    "version": "2.6.7",
+    "version": "2.7.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.6.7.tgz",
-        "hash": "sha512-4pfpm0qmYurFPWJe30ev/hw6BTub0mgdLkBgqukTsQxwOh/DIF0erJsB0mSbT6VSMJS8i/ZyHlMOQVAvSfbvRA=="
+        "url": "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.7.0.tgz",
+        "hash": "sha512-BHQKQLSCXRDZwDoc1A1UpOoV/G1bvv8K0RZC9pOqJHyQ6P+O2qnbSdr7UyVRCDfpTS8MO8+KgfdbZYcgvjscZA=="
       }
     }
   },
   "opencode-desktop": {
-    "version": "2.6.7",
+    "version": "2.7.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-linux-amd64.deb",
-        "hash": "sha256-8yjzycZlOgNwX14uuWLpgZgYPzMggWq+EzzZyLlLDQ4="
+        "url": "https://opencode.ai/files/bin/2.7.0/opencode-desktop-linux-amd64.deb",
+        "hash": "sha256-kdq7cNVNSIe1x/aT19zfXsrjLrQdyx7lvJ5fu81L/Hc="
       }
     }
   },
@@ -113,22 +113,22 @@
     }
   },
   "tsrs": {
-    "version": "7.1.0",
+    "version": "7.1.2",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/@tsrs/linux-x64-gnu/-/linux-x64-gnu-7.1.0.tgz",
-        "hash": "sha512-V7kG7ZCcySzxBL5pGMbUhJjCkKvWqWLsnLijMHaaXMxTRl233RS2uezDWQEQPfn+fBtPSXDMCDmifLVh9G0Tvg=="
+        "url": "https://registry.npmjs.org/@tsrs/linux-x64-gnu/-/linux-x64-gnu-7.1.2.tgz",
+        "hash": "sha512-J+k6dGGIWMjH1IjfhYzKYkU4o5A5daRT19K4+MZxm8dTDDOPOyIbU4klnDhQFAnVS9xEyTFKrdILhSQL2yfrmg=="
       }
     }
   },
   "vercel": {
-    "version": "69.10.0",
+    "version": "69.12.0",
     "type": "npm",
     "sources": {
       "x86_64-linux": {
-        "url": "https://registry.npmjs.org/vercel/-/vercel-69.10.0.tgz",
-        "hash": "sha512-9A8HJTjebi+OjMTWd/iZkFBO08zWGviRe2kPcxZymbFor8JeiEvklOgq1rTjaW/jddOBp1HoIWU1j6EplJLPLg=="
+        "url": "https://registry.npmjs.org/vercel/-/vercel-69.12.0.tgz",
+        "hash": "sha512-p8eR2YeALMLXORUItBzJFI7t9JQYpCK93C8VMg4crtEclnCZ9UosxBJZkLL00XeUS2CTqANDvTxqd6Php+19rA=="
       }
     },
     "lockfile": "pkgs/locks/vercel"
